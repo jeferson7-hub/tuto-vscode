@@ -1,0 +1,6 @@
+Snake es un joven soldado que es reclutado por el comandante de las fuerzas especiales FOXHOUND , Big Boss Este lo envía 
+en   una  misión secreta para mantelar una "Fortaleza Armada" que amenaza con gobernar el mundo, conocida como Outer Heaven. Snake derrota varios exintegrantes de la unidad de elite Fox Hound y logra llegar hasta el jefe de la fortaleza, donde 
+Snake cubre   que el propio Big Boss es el comandante de Outer Heaven y que el mismo era quien planeaba todo para conquistar la economía y política mundial pero le dice que el nunca pensó que llegaría tan lejos. Big Boss 
+activa la secuencia de autotrucción de Outer Heaven; Snake escapa en medio de la trucción total pués de combatir con 
+Big Boss. pués se cubre que en realidad enfrentó a Venom Snake o "El fantasma del Big Boss".        
+                                                                                                                                                                                                                                                       
